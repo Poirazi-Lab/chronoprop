@@ -58,8 +58,10 @@ training epochs, and runs in Google Colab.
 | `paper/` | the scripts that redraw every figure and print its legend statistics from the archived runs ([Reproduce figures](https://poirazi-lab.github.io/chronoprop/reproduce.html)) |
 | `tests/` | checks that the package reproduces the research code, run on every push |
 
-The results of every run behind the figures and the trained networks of Fig. 6 (Fig. 5's
-best SHD network among them, at the defect levels the paper quotes) are archived on Zenodo ([10.5281/zenodo.24461579](https://doi.org/10.5281/zenodo.24461579)).
+Zenodo archives the code of version 1.0.0 ([10.5281/zenodo.24718667](https://doi.org/10.5281/zenodo.24718667))
+and the results of every run behind the figures, with the trained networks of Fig. 6 at the
+defect levels the paper quotes, Fig. 5's best SHD network among them
+([10.5281/zenodo.24461579](https://doi.org/10.5281/zenodo.24461579)).
 
 ## Cite
 

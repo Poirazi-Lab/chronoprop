@@ -18,10 +18,11 @@ If you use ChronoProp in your work, please cite the paper.
 
 ## Code and data
 
-The data are archived on Zenodo.
+The code and the data are archived on Zenodo, each with its own DOI.
 
 | What | DOI |
 |---|---|
+| The code, version 1.0.0 | [10.5281/zenodo.24718667](https://doi.org/10.5281/zenodo.24718667) |
 | The results of every run behind the figures, and the trained networks of Fig. 6 (Fig. 5's best SHD network among them, at the defect levels the paper quotes) | [10.5281/zenodo.24461579](https://doi.org/10.5281/zenodo.24461579) |
 
 ## License
