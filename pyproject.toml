@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chronoprop"
+version = "1.0.0"
+description = "ChronoProp: training spiking neural networks with one gradient per time window"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Michalis Pagkalos" }]
+dependencies = [
+    "torch>=2.2",
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "h5py>=3.8",
+    "scikit-learn>=1.2",
+    "matplotlib>=3.7",
+    "tqdm>=4.60",
+]
+
+[project.urls]
+Homepage = "https://poirazi-lab.github.io/chronoprop"
+Source = "https://github.com/Poirazi-Lab/chronoprop"
+
+[project.optional-dependencies]
+images = ["torchvision>=0.17"]
+test = ["pytest>=7", "nbmake>=1.5"]
+docs = ["sphinx>=7", "shibuya", "myst-nb>=1.0", "sphinx-copybutton", "sphinx-design"]
+
+[tool.setuptools.packages.find]
+include = ["chronoprop*"]
+
+[tool.setuptools.package-data]
+chronoprop = ["data/*.json", "data/*.npz", "reference/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "local: needs files that exist only on the development machine (skipped elsewhere)",
+]

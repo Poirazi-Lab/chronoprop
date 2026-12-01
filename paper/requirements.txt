@@ -1,0 +1,11 @@
+# The environment the paper's figures were drawn in. With these versions (and the Arial
+# font installed) `make_figures.py` reproduces every figure pixel for pixel; newer
+# versions give the same tables and statistics, with small differences in rendering.
+# They need Python 3.11 or 3.12. Install the chronoprop package first (pip install -e .
+# from the repository root).
+numpy==1.26.4
+matplotlib==3.10.0
+scipy==1.17.1
+torch==2.6.0
+torchvision==0.21.0
+h5py==3.14.0

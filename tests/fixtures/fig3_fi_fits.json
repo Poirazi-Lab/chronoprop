@@ -1,0 +1,28 @@
+{
+ "coarse": {
+  "fitted_gain": 4.234070890632892,
+  "fitted_threshold": 0.18639528048136217,
+  "r_squared": 0.9464104883372784,
+  "fi_scale": 3.9346934028736658,
+  "applied_gain": 1.0760866113584806,
+  "applied_threshold": 0.7334082804368023,
+  "dt": 0.001,
+  "window": 0.01,
+  "num_currents": 201,
+  "max_current": 1.0,
+  "tau_syn": 0.002
+ },
+ "fine": {
+  "fitted_gain": 5.264463462656783,
+  "fitted_threshold": 0.2301934779185113,
+  "r_squared": 0.9654642902314663,
+  "fi_scale": 4.877057549928598,
+  "applied_gain": 1.0794343533497686,
+  "applied_threshold": 1.1226668394267976,
+  "dt": 0.0001,
+  "window": 0.01,
+  "num_currents": 201,
+  "max_current": 1.0,
+  "tau_syn": 0.002
+ }
+}

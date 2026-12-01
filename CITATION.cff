@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "ChronoProp"
+abstract: "Training spiking neural networks with one gradient per time window."
+type: software
+authors:
+  - family-names: Pagkalos
+    given-names: Michalis
+    affiliation: "Institute of Molecular Biology and Biotechnology, Foundation for Research and Technology-Hellas"
+version: 1.0.0
+date-released: "2026-12-01"
+license: MIT
+repository-code: "https://github.com/Poirazi-Lab/chronoprop"
+url: "https://poirazi-lab.github.io/chronoprop"
+keywords:
+  - spiking neural networks
+  - neuromorphic computing
+  - training
+preferred-citation:
+  type: article
+  title: "Decoupling the clocks of learning and computing in spiking neural networks"
+  authors:
+    - family-names: Pagkalos
+      given-names: Michalis
+      affiliation: "Institute of Molecular Biology and Biotechnology, Foundation for Research and Technology-Hellas"
+    - family-names: Poirazi
+      given-names: Panayiota
+      affiliation: "Institute of Molecular Biology and Biotechnology, Foundation for Research and Technology-Hellas"
+  year: 2026
+  journal: "arXiv"
+  identifiers:
+    - type: doi
+      value: "10.48550/arXiv.2611.34381"
+    - type: other
+      value: "arXiv:2611.34381"
+  url: "https://arxiv.org/abs/2611.34381"
