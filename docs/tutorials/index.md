@@ -3,18 +3,13 @@
 ```{admonition} Running the tutorials
 :class: note
 
-Each page shows the tutorial as we ran it in Google Colab Pro, on a T4 GPU or on the
-CPU as noted beside its Colab badge, outputs included, so you can read it without
-running anything. To run it yourself, open it in Colab, where the free T4 GPU is
-enough. The free tier limits GPU time and disconnects idle sessions, so the longer
-tutorials may stop early. For full-length runs, see {doc}`Run locally
-<../run_locally>`.
+Each tutorial shows its outputs from our run in Google Colab, so you can read it
+without running anything. To run it yourself, open it in Colab. The free T4 GPU is
+enough, but the free tier disconnects long sessions, so the longer tutorials may stop
+early. For full-length runs, see {doc}`Run locally <../run_locally>`.
 
-The paper's networks were compiled with TorchScript.
-Colab now runs a newer PyTorch whose TorchScript can no longer compile the surrogate
-gradient of the BPTT baseline, which every neuron model contains, so the tutorials run
-all networks uncompiled there. The results are the same up to rounding, and training
-can take longer. We plan to port the code to `torch.compile`, PyTorch's new compiler.
+Colab's PyTorch can no longer compile our networks with TorchScript, so they run
+uncompiled there, with the same results up to rounding and possibly slower.
 ```
 
 ::::::{grid} 1 1 2 2
