@@ -1,10 +1,9 @@
 # ChronoProp
 
-ChronoProp trains spiking neural networks with **one gradient per time window** instead
-of one per simulation step. The network is simulated without gradients, as a black box
-that reports how many spikes each neuron fired in each window. The gradient then passes
-through each neuron's firing curve, measured once before training and fitted with a
-straight line.
+ChronoProp is an alternative to backpropagation through time (BPTT) for training spiking
+neural networks. It counts each neuron's spikes in fixed time windows and takes one
+gradient per window from its fitted FI curve, not one per simulation step. Training needs
+less time and memory and stays stable at fine timesteps.
 
 This repository holds the code of the paper *Decoupling the clocks of learning and
 computing in spiking neural networks* (Pagkalos & Poirazi, [arXiv:2611.34381](https://arxiv.org/abs/2611.34381)):
@@ -36,17 +35,8 @@ net = cp.networks.ChronoPropRecurrent(700, 200, 20, window_steps=100, proxy_gain
 ## Tutorials
 
 Each tutorial reproduces one figure for one seed, with the paper's settings and fewer
-training epochs, and runs in Google Colab.
-
-| # | Tutorial | Paper | |
-|---|---|---|---|
-| 1 | A gradient per time window | Fig. 1 | [Open in Colab](https://colab.research.google.com/github/Poirazi-Lab/chronoprop/blob/main/docs/tutorials/01_how_chronoprop_learns.ipynb) |
-| 2 | Efficient image classification | Fig. 2 | [Open in Colab](https://colab.research.google.com/github/Poirazi-Lab/chronoprop/blob/main/docs/tutorials/02_image_classification.ipynb) |
-| 3 | Learning from temporal data | Fig. 3 | [Open in Colab](https://colab.research.google.com/github/Poirazi-Lab/chronoprop/blob/main/docs/tutorials/03_learning_in_time.ipynb) |
-| 4a | Adaptive neurons | Fig. 4 | [Open in Colab](https://colab.research.google.com/github/Poirazi-Lab/chronoprop/blob/main/docs/tutorials/04a_adaptive_neurons.ipynb) |
-| 4b | Neurons with a dendrite | Fig. S7 | [Open in Colab](https://colab.research.google.com/github/Poirazi-Lab/chronoprop/blob/main/docs/tutorials/04b_dendritic_neurons.ipynb) |
-| 5 | Near-SOTA performance with LIF networks | Fig. 5 | [Open in Colab](https://colab.research.google.com/github/Poirazi-Lab/chronoprop/blob/main/docs/tutorials/05_plain_lif_networks.ipynb) |
-| 6 | Robustness to hardware defects | Fig. 6 | [Open in Colab](https://colab.research.google.com/github/Poirazi-Lab/chronoprop/blob/main/docs/tutorials/06_hardware_defects.ipynb) |
+training epochs, and runs in Google Colab. Visit them at
+[poirazi-lab.github.io/chronoprop/tutorials](https://poirazi-lab.github.io/chronoprop/tutorials/).
 
 ## Repository
 
